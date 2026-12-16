@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://infoamtaxsolutions-create.github.io/am-tax-solution/sitemap.xml
